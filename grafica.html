@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráficas</title>
+    <link rel="icon" type="image/png" href="assets/ico/horario.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/loginstyle.css">
+</head>
+
+<body>
+    <!-- Contenedor global -->
+    <div class="contenedor">
+        <!-- Cabecera -->
+        <header class="caja header">
+            <h1><a href="./grafica.html" id="titulo">GRÁFICAS</a></h1>
+            
+        </header>
+        <!-- Fin de cabecera -->
+        <!-- Menú de navegación -->
+        <nav class="caja navbar menut">
+            <a href="./index.html" class="enlace">Inicio</a>
+            <a href="./documentacion.html" class="enlace">Documentación</a>
+            <a href="./tributo.html" class="enlace">Tributo</a>
+            <a href="./horario.html" class="enlace">Horario</a>
+        </nav>
+        <!-- Fin de menú de navegación -->
+        <!-- Contenedor principal-->
+        <article class="graficas article logincontainer">
+            <h3 style="color: beige;">GOTY 2022</h3>
+            <div>
+                <canvas id="myChart"></canvas>
+            </div>
+
+            <h3 style="color: beige;">Builds</h3>
+            <div>
+                <canvas id="grafica2"></canvas>
+            </div>
+
+        </article>
+        <!-- Fin de Contenedor Principal-->
+        <!-- Pié de página -->
+        <footer class="caja footer">Copyright &copy; 2025, diseñado por Manuel Camacho Font</footer>
+        <!-- Fin de pié de página -->
+    </div>
+    <!-- Fin de contenedor global -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="assets/js/graficas.js"></script>
+
+</body>
+
+</html>

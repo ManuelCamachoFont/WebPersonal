@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="icon" type="image/png" href="assets/ico/horario.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/loginstyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+</head>
+
+<body>
+    <!-- Contenedor global -->
+    <div class="contenedor">
+        <!-- Cabecera -->
+        <header class="caja header">
+            <h1><a href="./login.html" id="titulo">LOG IN</a></h1>
+
+        </header>
+        <!-- Fin de cabecera -->
+        <!-- Menú de navegación -->
+        <nav class="caja navbar menut">
+            <a href="./index.html" class="enlace">Inicio</a>
+            <a href="./documentacion.html" class="enlace">Documentación</a>
+            <a href="./tributo.html" class="enlace">Tributo</a>
+            <a href="./horario.html" class="enlace">Horario</a>
+            <a href="./grafica.html" class="enlace">Gráficas</a>
+        </nav>
+        <!-- Fin de menú de navegación -->
+        <!-- Contenedor principal-->
+        <article class="caja article info logincontainer">
+
+            <form action="#" method="get" class="row g-3 needs-validation" novalidate>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Dirección email</label>
+                    <input type="email" name="email" class="form-control" id="exampleInputEmail1"
+                        aria-describedby="emailHelp" required>
+                    <div id="emailHelp" class="form-text">No compartiremos tu email con nadie.</div>
+                    <div class="valid-feedback">
+                        ¡Se ve bien!
+                    </div>
+                    <div class="invalid-feedback">
+                        Por favor escriba un mail válido.
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Contraseña</label>
+                    <input type="password" name="password" class="form-control" id="exampleInputPassword1" required>
+                    <div class="valid-feedback">
+                        ¡Se ve bien!
+                    </div>
+                    <div class="invalid-feedback">
+                        La contraseña no es correcta.
+                    </div>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Verificar</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+
+            </form>
+
+            <div class="col-12 mt-3" style="background-color: white;">
+                <div id="quilledit">
+
+                </div>
+            </div>
+
+        </article>
+        <!-- Fin de Contenedor Principal-->
+        <!-- Pié de página -->
+        <footer class="caja footer">Copyright &copy; 2025, diseñado por Manuel Camacho Font</footer>
+        <!-- Fin de pié de página -->
+    </div>
+    <!-- Fin de contenedor global -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="assets/js/validacion.js"></script>
+    <script src="assets/js/quill.js"></script>
+
+</body>
+
+</html>

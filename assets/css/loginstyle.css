@@ -1,0 +1,107 @@
+@font-face {
+    font-family: LEMON;
+    src: url(../font/LEMON.otf);
+}
+
+body{
+    background-image: url(../img/fondo.jpg);
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 6px;
+    grid-template-areas:
+    "header"
+    "navbar"
+    "article"
+    "footer"
+    ;
+
+}
+
+
+.caja{
+    box-shadow: 10px 6px 37px -13px ;
+    display: grid;
+    place-content: center;
+    text-shadow: 1px 1px grey;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    font-weight: 500;
+    border: solid;
+}
+
+.graficas{
+    box-shadow: 10px 6px 37px -13px ;
+    place-content: center;
+    text-shadow: 1px 1px grey;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    font-weight: 500;
+    border: solid;
+    background-color: lightgray;
+}
+
+.header{
+    font-family: LEMON;
+    text-decoration: color(srgb red rgb(161, 197, 161) rgb(104, 104, 131));
+    color: black;
+    grid-area: header;
+    background-color:navy;
+}
+
+.navbar{
+    background-color: beige;
+    grid-area: navbar;
+   
+}
+
+.article{
+    grid-area: article;
+}
+
+
+
+.footer{
+    color: white;
+    grid-area: footer;
+    background-color: black;
+}
+
+.menut{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menut a:hover{
+    translate: calc(8px);
+}
+
+.enlace{
+    background-color: navy ; 
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 15px;
+    border: solid;
+    box-shadow: 10px 6px 37px -13px;
+}
+
+.info{
+    background-color: rgba(73, 72, 71, 0.836);
+  
+}
+
+#titulo{
+    text-decoration: none;
+    color: black;
+}
+
+form{
+    color: beige;
+}
